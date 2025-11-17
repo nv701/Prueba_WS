@@ -1,0 +1,2191 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.w3.org/2002/07/owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:Guerra02="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#">
+    <Ontology rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FavorecioA -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FavorecioA"/>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Posee -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Posee">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tiene -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tiene">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#afectaAPais -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#afectaAPais">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#afectadosPor -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#afectadosPor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#asistidoPor -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#asistidoPor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#creoUn -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#creoUn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#dioOrigenA -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#dioOrigenA">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#firmo -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#firmo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#formaParte -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#formaParte">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ocurrioEn -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ocurrioEn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#participoEn -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#participoEn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#propiciadoPor -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#propiciadoPor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#refuagiadoEn -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#refuagiadoEn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#tieneAlianza -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#tieneAlianza">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#usan -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#usan">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#utiliza -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#utiliza">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#utilizadaEn -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#utilizadaEn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+    </ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ActorFechaNacimiento -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ActorFechaNacimiento">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Actor"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoAereoVelocidad -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoAereoVelocidad">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_aereo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoAlcance -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoAlcance">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoLigeroExplotable -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoLigeroExplotable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armas_ligeras"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoNavalSumergible -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoNavalSumergible">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_naval"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoCadenciaFuego -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoCadenciaFuego">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoCalibre -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoCalibre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoMasa -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoMasa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoPotencia -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoPotencia">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoTamaño -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoTamaño">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoTripulable -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoPesadoTripulable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoProcedencia -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoProcedencia">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoTipoMunicion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ArmamentoTipoMunicion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilGenero -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilGenero">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilImpactoPsicologico -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilImpactoPsicologico">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilMuerto -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilMuerto">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilReligion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#CivilReligion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidades_religiosas"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ComunidadNombreReligion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ComunidadNombreReligion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidades_religiosas"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Consecuencia -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Consecuencia">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Descripcion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Descripcion">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaDescripcion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaDescripcion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaMedio -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaMedio">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaNombre -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaNombre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaTipo -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EstrategiaTipo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistoricoDescripcion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistoricoDescripcion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistoricoFecha -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistoricoFecha">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistoricoNombre -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistoricoNombre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FuerzaMilitarCantidadPersonal -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FuerzaMilitarCantidadPersonal">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FuerzaMilitarImpactoPsicologico -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FuerzaMilitarImpactoPsicologico">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FuerzaMilitarUbicacion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#FuerzaMilitarUbicacion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraCausa -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraCausa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraDescripcion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraDescripcion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraFechaFin -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraFechaFin">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraFechaInicio -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraFechaInicio">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraImpactoCultural -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraImpactoCultural">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraImpactoEconomico -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraImpactoEconomico">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraImpactoSocial -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraImpactoSocial">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraRevolucionaria -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraRevolucionaria">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraTecnologiaUsada -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#GuerraTecnologiaUsada">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaDescripcion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaDescripcion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaFuente -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaFuente">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaOrigen -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaOrigen">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaPeriodo -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#IdeologiaPeriodo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#MateriaPrimaUnidadMedida -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#MateriaPrimaUnidadMedida">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nombre -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nombre">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OISecretarioGeneral -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OISecretarioGeneral">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OISede -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OISede">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OISigla -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OISigla">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisCapital -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisCapital">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisIdioma -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisIdioma">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisNombre -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisNombre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisPIB -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisPIB">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisPoblacion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisPoblacion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisSuperficie -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisSuperficie">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisTIpoMoneda -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PaisTIpoMoneda">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PrisioneroCondicion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PrisioneroCondicion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PrisioneroDerecho -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PrisioneroDerecho">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PrisioneroFuente -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#PrisioneroFuente">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoCantidad -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoCantidad">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoDescripcion -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoDescripcion">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoNombre -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoNombre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoTipo -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#RecursoTipo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tipo -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tipo">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#TratadoCausa -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#TratadoCausa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Actor -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Actor">
+        <rdfs:comment>Entidades o personas que participan en eventos históricos. Puede incluir líderes militares, políticos, comandantes, o cualquier persona relevante en los acontecimientos.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:comment>Equipamiento militar usado en guerras. Se subdivide en:</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_aereo -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_aereo">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:comment>Recursos militares aéreos: aviones de combate, bombarderos, helicópteros, drones, misiles aire-aire.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_naval -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_naval">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:comment>Recursos militares marítimos: barcos de guerra, submarinos, portaaviones, destructores, fragatas.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:comment>Recursos militares terrestres de gran calibre: tanques, artillería pesada, lanzacohetes, vehículos blindados.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armas_ligeras -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armas_ligeras">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento"/>
+        <rdfs:comment>Armamento portátil de infantería: rifles, pistolas, ametralladoras, granadas, armamento personal.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Actor"/>
+        <rdfs:comment>Representa a la población civil que participa o se ve afectada por eventos históricos (guerras, conflictos).</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidades_religiosas -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidades_religiosas">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:comment>Grupos religiosos organizados que pueden tener roles en eventos históricos</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso"/>
+        <rdfs:comment>Planes militares o políticos de alto nivel diseñados para alcanzar objetivos en guerras o conflictos.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico">
+        <rdfs:comment>Clase que representa acontecimientos importantes en la historia. Eventos que tienen relevancia histórica documentada.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Actor"/>
+        <rdfs:comment>Representa las fuerzas armadas, ejércitos o grupos militares organizados que participan en conflictos bélicos.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra">
+        <rdfs:comment>Conflictos armados entre naciones, estados o grupos. Ejemplo: Guerra de Independencia de Estados Unidos.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia">
+        <rdfs:comment>Conjunto de ideas, creencias y valores políticos, sociales o filosóficos que guían a grupos o naciones. Ejemplos: liberalismo, conservadurismo, socialismo, nacionalismo.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso"/>
+        <rdfs:comment>Los paises compiten por su control para ganar poder y dinero</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Actor"/>
+        <rdfs:comment>Entidades supranacionales que median, observan o participan en eventos históricos (ej: ONU, Cruz Roja, alianzas militares).</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais">
+        <rdfs:comment>Entidades geopolíticas soberanas o territorios reconocidos. Estados-nación que participan en eventos históricos.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:comment>Civiles o militares capturados durante conflictos</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso">
+        <rdfs:comment>Clase que representa procedimientos, métodos o secuencias de acciones en el contexto histórico.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Recurso">
+        <rdfs:comment>representa elementos materiales utilizados en eventos históricos, especialmente en contextos militares.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <rdfs:comment>Personas desplazadas por guerras o conflictos</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado -->
+
+    <Class rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Proceso"/>
+        <rdfs:comment>Los tratados pueden prevenir o desencadenar guerras al establecer alianzas, definir fronteras o imponer condiciones que generen tensiones. También sirven para formalizar la paz y resolver conflictos tras un enfrentamiento bélico.</rdfs:comment>
+    </Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ASEAN -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ASEAN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:Descripcion>Organización política y económica de países del sudeste asiático para promover cooperación regional</Guerra02:Descripcion>
+        <Guerra02:Nombre>Asociación de Naciones del Sudeste Asiático</Guerra02:Nombre>
+        <Guerra02:Tipo>Organizacion Regional</Guerra02:Tipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Acuerdos_de_Dayton -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Acuerdos_de_Dayton">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Alemania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Alemania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisNombre>Alemania</Guerra02:PaisNombre>
+        <Guerra02:PaisPIB rdf:datatype="http://www.w3.org/2001/XMLSchema#double">2.0E11</Guerra02:PaisPIB>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Aluminio -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Aluminio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima"/>
+        <Guerra02:MateriaPrimaUnidadMedida>Toneladas</Guerra02:MateriaPrimaUnidadMedida>
+        <Guerra02:RecursoDescripcion>Metal ligero para industria aeroespacial</Guerra02:RecursoDescripcion>
+        <Guerra02:RecursoNombre>Aluminio</Guerra02:RecursoNombre>
+        <Guerra02:RecursoTipo>Metal</Guerra02:RecursoTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armada_España -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armada_España">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#España"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">25000</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarUbicacion>Rota, España</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Banglades -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Banglades">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Belgica -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Belgica">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:PaisIdioma>Neerlandés, Francés, Alemán</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Bélgica</Guerra02:PaisNombre>
+        <Guerra02:PaisPIB rdf:datatype="http://www.w3.org/2001/XMLSchema#double">4.5E13</Guerra02:PaisPIB>
+        <Guerra02:PaisTIpoMoneda>Franco belga</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Bosnia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Bosnia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Carrera_armamentista -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Carrera_armamentista">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <Guerra02:utilizadaEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria"/>
+        <Guerra02:EstrategiaMedio>Armas nucleares y convencionales</Guerra02:EstrategiaMedio>
+        <Guerra02:EstrategiaNombre>Carrera Armamentista</Guerra02:EstrategiaNombre>
+        <Guerra02:EstrategiaTipo>Disuasión</Guerra02:EstrategiaTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Caza_F35 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Caza_F35">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_aereo"/>
+        <Guerra02:ArmamentoAereoVelocidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1900.0</Guerra02:ArmamentoAereoVelocidad>
+        <Guerra02:ArmamentoAlcance rdf:datatype="http://www.w3.org/2001/XMLSchema#double">22000.0</Guerra02:ArmamentoAlcance>
+        <Guerra02:ArmamentoProcedencia>Estados Unidos</Guerra02:ArmamentoProcedencia>
+        <Guerra02:ArmamentoTipoMunicion>Misiles aire-aire</Guerra02:ArmamentoTipoMunicion>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">12.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoNombre>F-35 Lighning II</Guerra02:RecursoNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#China -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#China">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisIdioma>Chino</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>China</Guerra02:PaisNombre>
+        <Guerra02:PaisTIpoMoneda>Yoan</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ciber_ataque -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ciber_ataque">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <Guerra02:EstrategiaNombre>dadasa</Guerra02:EstrategiaNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Alemania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Alemania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <Guerra02:CivilGenero>Masculino:40000000 ,Femenino:42000000</Guerra02:CivilGenero>
+        <Guerra02:CivilImpactoPsicologico>Trauma generalizado por bombardeos aéreos, pérdidas familiares y desplazamientos forzados; aumento de depresión y ansiedad en la posguerra.</Guerra02:CivilImpactoPsicologico>
+        <Guerra02:CivilReligion>Cristiana</Guerra02:CivilReligion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Bosnia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Bosnia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <Guerra02:CivilGenero>Masculino:800000, Femenino:850000</Guerra02:CivilGenero>
+        <Guerra02:CivilImpactoPsicologico>Niños y adultos expuestos al asedio de Sarajevo y a la violencia étnica desarrollaron traumas severos y trastornos depresivos crónicos.</Guerra02:CivilImpactoPsicologico>
+        <Guerra02:CivilReligion>Musulmana</Guerra02:CivilReligion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Hiroshima -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Hiroshima">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <Guerra02:CivilGenero>Masculino: 200000,Femenino:210000</Guerra02:CivilGenero>
+        <Guerra02:CivilReligion>Shintoista / Budista</Guerra02:CivilReligion>
+        <Guerra02:FuerzaMilitarImpactoPsicologico>Supervivientes de la bomba atómica (&apos;hibakusha&apos;) sufrieron estrés postraumático, ansiedad y estigma social durante décadas.</Guerra02:FuerzaMilitarImpactoPsicologico>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Siria -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Siria">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <Guerra02:CivilGenero>Masculino:7000000 ,Femenino:7200000</Guerra02:CivilGenero>
+        <Guerra02:CivilImpactoPsicologico>Más del 50% de los niños presentan síntomas de estrés postraumático; adultos muestran altos niveles de ansiedad y pérdida del sentido de seguridad.</Guerra02:CivilImpactoPsicologico>
+        <Guerra02:CivilReligion>Musulmana</Guerra02:CivilReligion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Ucrania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles_Ucrania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Civiles"/>
+        <Guerra02:CivilGenero>Masculino:10000000 ,Femenino:10500000</Guerra02:CivilGenero>
+        <Guerra02:CivilImpactoPsicologico>&quot;Población Civil de Ucrania</Guerra02:CivilImpactoPsicologico>
+        <Guerra02:CivilImpactoPsicologico>Millones de desplazados internos sufren trauma, duelo y ansiedad; se implementaron programas de apoyo psicológico coordinados por la Cruz Roja.</Guerra02:CivilImpactoPsicologico>
+        <Guerra02:CivilReligion>Cristiana Ortodoxa</Guerra02:CivilReligion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidad1 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidad1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Comunidades_religiosas"/>
+        <Guerra02:CivilReligion>Catolico</Guerra02:CivilReligion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Contencion -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Contencion">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <Guerra02:utilizadaEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria"/>
+        <Guerra02:EstrategiaNombre>Doctrina de Contencion</Guerra02:EstrategiaNombre>
+        <Guerra02:EstrategiaTipo>Politica Exterior</Guerra02:EstrategiaTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Croacia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Croacia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:PaisIdioma>Croata</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Croacia</Guerra02:PaisNombre>
+        <Guerra02:PaisPIB rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.2E13</Guerra02:PaisPIB>
+        <Guerra02:PaisTIpoMoneda>Kuna</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Declaración_Universal_de_Derechos_Humanos -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Declaración_Universal_de_Derechos_Humanos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+        <Guerra02:Descripcion>La Declaración Universal de los Derechos Humanos (DUDH) es un documento fundamental proclamado por la ONU en 1948, que establece los derechos humanos básicos que deben ser protegidos en todo el mundo.</Guerra02:Descripcion>
+        <Guerra02:Nombre>Declaracion universal de derechos humanoss</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Disuacion_Nuclear -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Disuacion_Nuclear">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <Guerra02:utilizadaEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria"/>
+        <Guerra02:EstrategiaNombre>Destruccion Mutua Asegurada</Guerra02:EstrategiaNombre>
+        <Guerra02:EstrategiaTipo>Estrategia Militar</Guerra02:EstrategiaTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Drones -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Drones">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_aereo"/>
+        <Guerra02:ArmamentoAereoVelocidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">2000.0</Guerra02:ArmamentoAereoVelocidad>
+        <Guerra02:ArmamentoAlcance rdf:datatype="http://www.w3.org/2001/XMLSchema#double">30000.0</Guerra02:ArmamentoAlcance>
+        <Guerra02:ArmamentoProcedencia>China</Guerra02:ArmamentoProcedencia>
+        <Guerra02:ArmamentoTipoMunicion>Camikaze</Guerra02:ArmamentoTipoMunicion>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoNombre>Drones de Ataque</Guerra02:RecursoNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_Alemania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_Alemania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">18000000</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarImpactoPsicologico>Se registraron traumas severos, fatiga de combate y estrés moral en combatientes; el término &apos;neurosis de guerra&apos; se usó ampliamente tras la rendición.</Guerra02:FuerzaMilitarImpactoPsicologico>
+        <Guerra02:FuerzaMilitarUbicacion>Europa, 1939–1945</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_EEUU -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_EEUU">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2600000</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarImpactoPsicologico>Más de 30% de los veteranos presentaron estrés postraumático (TEPT) y trauma moral tras el combate; se documentaron secuelas de adicción y aislamiento social.</Guerra02:FuerzaMilitarImpactoPsicologico>
+        <Guerra02:FuerzaMilitarUbicacion>Vietnam del Sur, 1965–1973</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_España -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_España">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#España"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80000</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarUbicacion>Madrid, España</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_ReinoUnido -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_ReinoUnido">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">25500</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarImpactoPsicologico>Veteranos británicos presentaron estrés, depresión y traumas por condiciones extremas y pérdidas rápidas; se crearon programas de apoyo psicológico en 1983.</Guerra02:FuerzaMilitarImpactoPsicologico>
+        <Guerra02:FuerzaMilitarUbicacion>Islas Malvinas, Atlántico Sur</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_Rusia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_Rusia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">620000</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarImpactoPsicologico>Soldados soviéticos regresaron con altos índices de estrés postraumático y adicciones; la falta de reconocimiento público agravó el impacto psicológico.</Guerra02:FuerzaMilitarImpactoPsicologico>
+        <Guerra02:FuerzaMilitarUbicacion>Afganistán</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_Ucrania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ejercito_Ucrania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fuerzas_Militares"/>
+        <Guerra02:FuerzaMilitarCantidadPersonal rdf:datatype="http://www.w3.org/2001/XMLSchema#int">250000</Guerra02:FuerzaMilitarCantidadPersonal>
+        <Guerra02:FuerzaMilitarImpactoPsicologico>Miles de combatientes presentan trastornos de estrés postraumático, insomnio y trauma por exposición continua al combate; se han abierto clínicas psicológicas militares</Guerra02:FuerzaMilitarImpactoPsicologico>
+        <Guerra02:FuerzaMilitarUbicacion>Frente Oriental, Ucrania</Guerra02:FuerzaMilitarUbicacion>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#España -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#España">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisIdioma>Castellano</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>España</Guerra02:PaisNombre>
+        <Guerra02:PaisTIpoMoneda>Euro</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estados_Unidos -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estados_Unidos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN"/>
+        <Guerra02:PaisIdioma>Ingles</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Estados Unidos</Guerra02:PaisNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fascismo -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fascismo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fragata_Bazan -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Fragata_Bazan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_naval"/>
+        <Guerra02:ArmamentoAlcance rdf:datatype="http://www.w3.org/2001/XMLSchema#double">8000.0</Guerra02:ArmamentoAlcance>
+        <Guerra02:ArmamentoNavalSumergible rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:ArmamentoNavalSumergible>
+        <Guerra02:ArmamentoProcedencia>España</Guerra02:ArmamentoProcedencia>
+        <Guerra02:ArmamentoTipoMunicion>Misiles superficie-aire</Guerra02:ArmamentoTipoMunicion>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">5.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoNombre>Fragata Alvaro de Buzan</Guerra02:RecursoNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisIdioma>Frances</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Francia</Guerra02:PaisNombre>
+        <Guerra02:PaisTIpoMoneda>Euro</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Gas_Natural -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Gas_Natural">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima"/>
+        <Guerra02:MateriaPrimaUnidadMedida>Metros cúbicos</Guerra02:MateriaPrimaUnidadMedida>
+        <Guerra02:RecursoDescripcion>Combustible para calefacción y transporte</Guerra02:RecursoDescripcion>
+        <Guerra02:RecursoNombre>Gas Natural</Guerra02:RecursoNombre>
+        <Guerra02:RecursoTipo>Combustible</Guerra02:RecursoTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Grecia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Grecia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Civil_Española -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Civil_Española">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#España"/>
+        <Guerra02:Consecuencia>La religión se convirtió en un arma política. El bando republicano promovía el laicismo y la educación sin influencia clerical, mientras que el bando franquista defendía el catolicismo como base del Estado. Tras la victoria de Franco, la Iglesia recuperó poder e influencia en la educación y la moral pública.</Guerra02:Consecuencia>
+        <Guerra02:GuerraCausa>Causa religiosa parcial (ideológica):
+Aunque no fue puramente religiosa, tuvo un componente religioso muy fuerte, ya que enfrentó a sectores laicos y anticlericales (republicanos) contra conservadores y católicos (franquistas).
+Cómo influyó la religión:
+Durante la guerra se atacaron iglesias y se persiguió a miembros del clero, mientras que el bando franquista usó la religión católica como símbolo de legitimidad y orden moral.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>La Guerra Civil Española (1936-1939) fue un brutal conflicto armado que enfrentó al bando republicano y al bando nacionalista (franquista), tras un golpe de estado militar contra la Segunda República. La guerra resultó en la muerte de miles de personas, el exilio de muchos españoles, una profunda división social y económica, y la instauración de la larga dictadura de Francisco Franco (1939-1975). El conflicto se caracterizó por la participación de potencias extranjeras como la Unión Soviética, Alemania e Italia, y por la gran destrucción que causó en el país.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1939-04-01T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1936-07-17T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>Fomentó el nacionalismo chileno con himnos, monumentos y literatura como &quot;La Guerra del Pacífico&quot; de Benjamín Vicuña Mackenna, consolidando la identidad sureña y el orgullo bélico.
+En Perú y Bolivia, generó trauma cultural con el indigenismo literario y narrativas de derrota, influyendo en el modernismo y la reflexión sobre desigualdades coloniales en el arte andino.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoCultural>Inspiró obras icónicas como &quot;Guernica&quot; de Picasso y novelas de Hemingway y Orwell, simbolizando el horror bélico y dividiendo ideológicamente el arte mundial.
+Provocó exilio masivo de intelectuales y censura franquista, dejando un trauma colectivo que reprimió la cultura española por décadas.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Ruina de la agricultura e industria, inflación extrema, migración de población y pérdida de capital humano</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Bombardeos aéreos, radio de comunicaciones y transporte militar mecanizado básico</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerra Civil Española</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Civil_Libanesa -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Civil_Libanesa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:GuerraCausa>Tensiones religiosas y étnicas exacerbadas por la desigualdad política y la intervención extranjera.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Conflicto multifacético en el Líbano, con divisiones entre comunidades cristianas, musulmanas y drusas.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1990-10-13T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1975-04-13T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>Fragmentó la vibrante escena cultural de Beirut, destruyendo patrimonios y silenciando voces artísticas, mientras el trauma sectario inspiró literatura y cine sobre identidad dividida.
+La diáspora libanesa enriqueció culturas globales con música, poesía y narrativas de exilio, como obras de Amin Maalouf, fomentando un renacimiento post-guerra en el arte contemporáneo.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra Civil Libanesa</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Mahdista -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Mahdista">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:GuerraCausa>Movimiento religioso que buscaba purificar el islam y expulsar a los colonizadores cristianos.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Rebelión islámica en Sudán contra el dominio colonial anglo-egipcio, liderada por Muhammad Ahmad al-Mahdi.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1898-02-09T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1881-06-29T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>incluyó la imposición de un islam más puritano y conservador, la quema de libros y la creación de una identidad sudanesa nacionalista al unir etnias bajo una causa religiosa común, y provocó una ruptura con el pasado colonial y la influencia extranjera.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra Mahdista</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Proxy -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Proxy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <Guerra02:utilizadaEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria"/>
+        <Guerra02:EstrategiaNombre>Guerra Proxy</Guerra02:EstrategiaNombre>
+        <Guerra02:EstrategiaTipo>Estrategia MIlitar</Guerra02:EstrategiaTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Revolucionaria_Francesa -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Revolucionaria_Francesa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Campo_Formio"/>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1962-11-21T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1962-10-20T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>se manifestó en la difusión de los ideales de libertad, igualdad y fraternidad, la creación de un fuerte nacionalismo y la unificación de una identidad nacional.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Las guerras revolucionarias francesas tuvieron un profundo impacto económico negativo a corto plazo para Francia, exacerbando la crisis financiera y aumentando la deuda, pero también sentaron las bases para la introducción de la modernidad económica a largo plazo mediante la abolición del feudalismo y la simplificación del sistema fiscal, impulsando así una economía de mercado en Francia y Europa</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraImpactoSocial>Las guerras revolucionarias francesas tuvieron un profundo impacto social al abolir el sistema feudal y los privilegios de la nobleza, instaurar la Declaración de los Derechos del Hombre y del Ciudadano que promovió la igualdad y la libertad, y al impulsar el ascenso de la burguesía como clase dominante</Guerra02:GuerraImpactoSocial>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_SinoIndia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_SinoIndia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#China"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#India"/>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1802-03-27T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1792-04-20T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>el fortalecimiento del nacionalismo y la desconfianza mutua, la profundización de rivalidades geopolíticas que implican el control sobre el Tíbet y el Himalaya, y la creación de narrativas de soberanía que complican la resolución de disputas fronterizas</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Esta guerra entre China e India impactaría negativamente las economías de ambos países, aumentando los costos de importación y la inflación, desacelerando el consumo y afectando las exportaciones</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraImpactoEconomico>Impacto económico limitado, gastos militares altos, desplazamientos locales de población</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraImpactoSocial>El impacto social de la guerra sino-india en 1962 fue devastador, especialmente para la comunidad chino-india, que sufrió detenciones y deportaciones masivas</Guerra02:GuerraImpactoSocial>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Artillería de montaña y comunicaciones básicas</Guerra02:GuerraTecnologiaUsada>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Ucrania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_Ucrania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ucrania"/>
+        <Guerra02:GuerraImpactoEconomico>Caída del PIB en un 30%, inflación, pérdida de exportaciones agrícolas</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraTecnologiaUsada>Drones, inteligencia artificial, ciberataques</Guerra02:GuerraTecnologiaUsada>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Bosnia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Bosnia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Acuerdos_de_Dayton"/>
+        <Guerra02:Consecuencia>La educación fue utilizada como herramienta de segregación étnica. Escuelas divididas por religión y etnia perpetuaron el conflicto. La guerra interrumpió el acceso a la educación durante años y destruyó archivos y bibliotecas históricas.</Guerra02:Consecuencia>
+        <Guerra02:GuerraDescripcion>La guerra de Bosnia (1992-1995) fue un conflicto devastador durante la desintegración de Yugoslavia, marcado por el nacionalismo y la limpieza étnica, especialmente la masacre de Srebrenica, donde miles de bosnios fueron asesinados. Murieron alrededor de 100,000 personas, y millones fueron desplazados. La guerra concluyó con los Acuerdos de Dayton, mientras que el Tribunal Penal Internacional de Yugoslavia (TPIY) juzgó y condenó a los responsables de crímenes de guerra y genocidio.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1995-12-14T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1992-04-06T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>La guerra de Bosnia tuvo un profundo y devastador impacto cultural al destruir patrimonio histórico y religioso, y al utilizar la violencia y la discriminación para eliminar o desplazar a poblaciones enteras, lo que también provocó una profunda alteración en la identidad cultural de la nación y el trauma psicológico en la sociedad.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Colapso de infraestructura, desplazamiento masivo de población, pérdida de comercio y altos costos de reconstrucción</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Comunicaciones por radio, artillería táctica y logística mecanizada</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerra de Bosnia</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Bangladés -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Bangladés">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:creoUn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Banglades"/>
+        <Guerra02:GuerraCausa>Discriminación económica, política y cultural hacia la población bengalí.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Guerra entre Pakistán Occidental (actual Pakistán) y Pakistán Oriental (actual Bangladés) por la independencia de este último.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1971-12-16T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1971-03-26T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>consolidar la identidad nacional bengalí basada en el idioma y la cultura, separándola de la identidad impuesta por Pakistán y promoviendo una conciencia nacionalista que derivó en la creación de un estado independiente</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra de Independencia de Bangladés</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Estados_Unidos -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Estados_Unidos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estados_Unidos"/>
+        <Guerra02:creoUn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estados_Unidos"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Paris_1783"/>
+        <Guerra02:Consecuencia>Tras la abolición de la esclavitud, se crearon escuelas para afroamericanos y se amplió el acceso a la educación. Sin embargo, la segregación y la discriminación limitaron el acceso real al conocimiento durante décadas. 
+Se dio el nacimiento de los Estados Unidos de América, tras separarse del Imperio Británico.</Guerra02:Consecuencia>
+        <Guerra02:GuerraCausa>Dependencia de Los Estados Unidos</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>La guerra de la Independencia de los Estados Unidos de América (19 de abril de 1775-3 de septiembre de 1783) fue un conflicto armado que formó parte de la Revolución de las Trece Colonias, en la que las fuerzas independentistas estadounidenses organizadas como el Ejército Continental y comandadas por George Washington derrotaron al Ejército británico del Reino Unido. El conflicto se libró en América del Norte, el Caribe y el océano Atlántico. La guerra terminó con el Tratado de París, que dio como resultado que el Reino Unido finalmente reconociera la independencia de los Estados Unidos.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1865-04-09T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1861-04-12T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>la creación de un nuevo ideario nacional basado en valores de libertad e igualdad, la inspiración de revoluciones en otras partes del mundo, y el desarrollo de una cultura democrática y republicana con un fuerte sentido de identidad y destino nacional.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Pérdida de recursos financieros, interrupción de comercio colonial y rural, incremento de deuda estatal</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Fortificaciones, artillería de campaña y comunicaciones básicas de señalización</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerra de Independencia de Estados Unidos</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Grecia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Grecia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:creoUn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Grecia"/>
+        <Guerra02:GuerraCausa>Represión otomana, deseo de independencia nacional y apoyo europeo por motivos culturales y religiosos.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Rebelión del pueblo griego contra el Imperio Otomano para recuperar su soberanía.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1829-09-12T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1821-03-25T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>la creación de una identidad nacional moderna basada en el legado de la antigüedad clásica, el fortalecimiento del nacionalismo y el helenismo, y la inspiración del filofismo para las democracias futuras</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra de Independencia de Grecia</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Irlanda -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Irlanda">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:GuerraCausa>Conflictos religiosos e identitarios; católicos nacionalistas irlandeses contra protestantes leales al Reino Unido.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Lucha de Irlanda contra el dominio británico, con fuertes divisiones religiosas entre católicos irlandeses y protestantes unionistas.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1921-12-06T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1919-01-21T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>catalizando un nacionalismo cultural que impulsó el resurgimiento de la lengua gaélica y el deporte gaélico a través de organizaciones como la Liga Gaélica y la Asociación Atlética Gaélica (GAA), inspirando a una generación de escritores y artistas durante el Renacimiento Celta</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra de Independencia de Irlanda</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Mexico -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Independencia_de_Mexico">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Cordoba"/>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra de Independencia de Mexico</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Secesión_de_Noruega -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_Secesión_de_Noruega">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:creoUn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Noruega"/>
+        <Guerra02:GuerraCausa>Deseo de independencia noruega y desacuerdos sobre política exterior y soberanía.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Conflicto político que llevó a la disolución pacífica de la unión entre Suecia y Noruega.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1905-09-23T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1905-07-27T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>La &quot;secesión de Noruega&quot; de Suecia en 1905 tuvo un profundo impacto cultural, impulsando el nacionalismo noruego, el desarrollo de una identidad nacional única, y el florecimiento del romanticismo nacional con énfasis en el folclore y la historia. Se promovió el uso del nynorsk (un nuevo noruego basado en dialectos rurales) frente al danés (bokmål) y se impulsó la figura del campesino noruego como base de la nueva cultura.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Guerra de Secesión de Noruega</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_los_Treinta_Años -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_de_los_Treinta_Años">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Alemania"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_de_Westfalia"/>
+        <Guerra02:Consecuencia>Fue una guerra motivada por la intolerancia entre católicos y protestantes. Tras la Paz de Westfalia, se estableció la libertad religiosa y la separación entre poder político y religioso en algunos Estados. Este conflicto marcó el inicio de la secularización europea moderna.</Guerra02:Consecuencia>
+        <Guerra02:GuerraCausa>Fue originada por las tensiones entre católicos y protestantes dentro del Sacro Imperio Romano Germánico tras la Reforma Protestante.
+Cómo influyó la religión:
+Empezó como un conflicto por la libertad de culto y terminó convirtiéndose en una guerra política y territorial. Las diferencias doctrinales llevaron a masacres, saqueos de templos y persecuciones religiosas.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>La Guerra de los Treinta Años (1618-1648) fue un devastador conflicto europeo que se inició por tensiones religiosas entre católicos y protestantes en el Sacro Imperio Romano Germánico, pero degeneró en una lucha por el poder entre potencias europeas. La guerra causó una inmensa destrucción y pérdida de vidas, especialmente en Alemania, y concluyó con la firma del Tratado de Westfalia, que reconfiguró el mapa de Europa y estableció una base para la tolerancia religiosa.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1648-10-24T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1618-05-23T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>el declive de la influencia de la religión y el aumento del escepticismo y la individualidad, así como una revisión del derecho divino de los reyes, que erosionó la fe en el gobierno y sentó las bases para la Ilustración</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Devastación de territorios alemanes y centroeuropeos, caída del PIB agrícola y urbano, hambrunas y migraciones masivas</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Artillería de sitio, fortificaciones y pólvora.</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerra de los Treinta Años</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_del_pacifico -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_del_pacifico">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:Consecuencia>Pérdida territorial de Bolivia (salida al mar) y Perú (Tacna y Arica), fortalecimiento económico y militar de Chile, cambios en las fronteras y tensiones diplomáticas duraderas en la región.</Guerra02:Consecuencia>
+        <Guerra02:GuerraCausa>Conflicto por el control de territorios ricos en salitre y guano en el desierto de Atacama, disputas limítrofes entre Chile, Bolivia y Perú y desacuerdos sobre impuestos y concesiones mineras.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>La guerra del Pacífico fue un conflicto armado ocurrido entre 1879 y 1884 que enfrentó a Chile y a los aliados Bolivia y Perú. Se desarrolló en el océano Pacífico, el desierto de Atacama y las serranías y valles peruanos. En la historiografía peruana, también se le conoce como guerra del Guano y del Salitre o guerra del Salitre.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraImpactoCultural>como el fortalecimiento del nacionalismo en Chile y Perú, el surgimiento de una identidad militar chilena y el debate sobre el rol de la Iglesia y la laicidad en la educación peruana. También se generó un impacto en la cultura visual y de prensa con la publicación de caricaturas, retratos y mapas, y se produjo la explotación y apropiación de bienes culturales peruanos, especialmente libros de la Biblioteca Nacional.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Destrucción de ciudades y puertos, caída de la producción industrial y agrícola, necesidad de ayuda internacional.</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraTecnologiaUsada>Navíos de guerra, comunicaciones por radio y tácticas de aviación naval</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerra del pacifico</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ASEAN"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pacto_Varsovia"/>
+        <Guerra02:Consecuencia>División del mundo en bloques, conflictos indirectos (Corea, Vietnam, Afganistán), carrera nuclear y espacial, fortalecimiento de alianzas militares como la OTAN y el Pacto de Varsovia, y finalmente la disolución de la URSS y el predominio del modelo capitalista.</Guerra02:Consecuencia>
+        <Guerra02:Consecuencia>Impulsó la educación científica y técnica. La carrera espacial llevó a la creación de programas educativos en ingeniería, física y matemáticas (como el programa STEM en EE.UU.). También promovió la censura ideológica en los países comunistas, donde el acceso al conocimiento estaba limitado por el control estatal.</Guerra02:Consecuencia>
+        <Guerra02:GuerraCausa>Rivalidad ideológica y política entre Estados Unidos y la Unión Soviética tras la Segunda Guerra Mundial, lucha por expandir sus modelos (capitalismo vs. comunismo), carrera armamentista y desconfianza mutua en la reorganización del mundo.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>La Guerra Fría fue un enfrentamiento político, económico, social, ideológico, militar y propagandístico que tuvo lugar después de la Segunda Guerra Mundial entre dos bloques principales: Occidental (capitalista) y Oriental (comunista). Estos bloques estaban liderados por los Estados Unidos y la Unión Soviética, respectivamente. El inicio de este periodo se remonta a 1945.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1991-12-25T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1947-03-12T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>guerra ideológica y de propaganda que promovía las culturas estadounidense y soviética, usando el arte, el cine y la música como herramientas de persuasión</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Satélites, misiles balísticos intercontinentales</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerra Fria</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerras_de_la_Ex-Yugoslavia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerras_de_la_Ex-Yugoslavia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Bosnia"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Croacia"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Servia"/>
+        <Guerra02:Consecuencia>La religión fue usada como marcador étnico: católicos (croatas), ortodoxos (serbios) y musulmanes (bosnios). Los enfrentamientos religiosos derivaron en limpieza étnica y destrucción de templos y símbolos sagrados. La guerra fragmentó comunidades interreligiosas que antes convivían en relativa paz.</Guerra02:Consecuencia>
+        <Guerra02:GuerraDescripcion>Las guerras en la ex Yugoslavia fueron una serie de conflictos armados entre 1991 y 2001 que provocaron la desintegración de la federación yugoslava, dando lugar a la formación de nuevos estados independientes. Las guerras estuvieron marcadas por conflictos étnicos, limpieza étnica, crímenes de guerra, genocidios y un gran número de muertes y desplazados. Los conflictos se iniciaron con la declaración de independencia de Eslovenia y Croacia, y luego se expandieron a Bosnia y Herzegovina, y finalmente a Kosovo, involucrando a la OTAN en el bombardeo de Yugoslavia.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2001-01-01T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1991-08-17T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>redefinición de identidades nacionales y étnicas basadas en la división, la destrucción de un patrimonio cultural común y un pasado unificado, y la polarización de la sociedad a través de la instrumentalización del idioma y las tradiciones para reforzar las nuevas identidades</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Destrucción de infraestructura urbana y económica, inflación, desempleo masivo y dependencia de ayuda internacional</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Artillería pesada, minas terrestres, comunicaciones por radio y misiles de corto alcance</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerras de la Ex-Yugoslavia</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Hierro -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Hierro">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima"/>
+        <Guerra02:MateriaPrimaUnidadMedida>Toneladas</Guerra02:MateriaPrimaUnidadMedida>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1500000.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoDescripcion>Materia prima esencial para industria armamentística</Guerra02:RecursoDescripcion>
+        <Guerra02:RecursoNombre>Hierro</Guerra02:RecursoNombre>
+        <Guerra02:RecursoTipo>Metal</Guerra02:RecursoTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Holocausto -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Holocausto">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#EventoHistorico"/>
+        <Guerra02:propiciadoPor rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nazismo"/>
+        <Guerra02:EventoHistoricoDescripcion>Genocidio sistemático llevado a cabo por el régimen nazi durante la Segunda Guerra Mundial, que resultó en el asesinato de aproximadamente seis millones de judíos, además de millones de otras víctimas</Guerra02:EventoHistoricoDescripcion>
+        <Guerra02:EventoHistoricoFecha>1939–1945</Guerra02:EventoHistoricoFecha>
+        <Guerra02:Nombre>Holocausto</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#India -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#India">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:PaisIdioma>Hindi</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>India</Guerra02:PaisNombre>
+        <Guerra02:PaisPIB rdf:datatype="http://www.w3.org/2001/XMLSchema#double">2.5E10</Guerra02:PaisPIB>
+        <Guerra02:PaisTIpoMoneda>Rupia</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Italia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Italia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisNombre>Italia</Guerra02:PaisNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Japón -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Japón">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisNombre>Japón</Guerra02:PaisNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Las_Cruzadas -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Las_Cruzadas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:Consecuencia>Intensificaron la división entre cristianismo y mundo islámico.
+
+En regiones como Jerusalén, el control de lugares sagrados religiosos pasó de manos en varias ocasiones.
+
+También generaron tensiones dentro del cristianismo (latinos vs. ortodoxos).</Guerra02:Consecuencia>
+        <Guerra02:GuerraCausa>Fueron una serie de guerras impulsadas por la Iglesia Católica entre los siglos XI y XIII con el objetivo de recuperar Tierra Santa (Jerusalén) de manos musulmanas.
+Cómo influyó la religión:
+El Papa Urbano II convocó la Primera Cruzada en 1095 apelando al deber cristiano de liberar los lugares sagrados. La fe se convirtió en motivación militar, prometiendo indulgencias y salvación a los combatientes.</Guerra02:GuerraCausa>
+        <Guerra02:GuerraDescripcion>Las Cruzadas fueron una serie de guerras religiosas impulsadas por la Iglesia cristiana occidental durante la Plena Edad Media. Dichas campañas militares tenían como objetivo declarado recuperar para la Cristiandad la región de Oriente Próximo conocida como Tierra Santa, la cual se encontraba bajo el dominio del islam desde el siglo VII. Los participantes de las cruzadas, conocidos como cruzados, tomaban votos religiosos de manera temporal y se les concedía indulgencia por sus pecados.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1291-07-18T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1096-05-25T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>generaron un gran intercambio cultural y de conocimientos entre Oriente y Occidente, introduciendo en Europa la ciencia, la filosofía y las matemáticas islámicas, lo que influyó en el Renacimiento. Se fortalecieron las órdenes militares y religiosas, surgió el ideal caballeresco y aumentó la inflación de las ciudades italianas. Sin embargo, también provocaron intolerancia, antisemitismo y un aumento de las hostilidades entre cristianos y musulmanes.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Impacto económico variado: gasto militar alto, comercio incrementado en algunas rutas, pérdida de capital humano.</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Caballería pesada, catapultas, fortificaciones y navegación básica de guerra.</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Guerras de Cruzadas religiosas</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Liga_de_Naciones -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Liga_de_Naciones">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:Descripcion>Primera organización internacional creada para mantener la paz mundial después de la Primera Guerra Mundial</Guerra02:Descripcion>
+        <Guerra02:Nombre>Liga de Naciones</Guerra02:Nombre>
+        <Guerra02:Tipo>Organizacion Intergubernamental</Guerra02:Tipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nacionalismo -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nacionalismo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+        <Guerra02:IdeologiaDescripcion>fomentan el orgullo y la identidad nacional, generando rivalidades y deseos de autodeterminación que pueden derivar en guerras. Además, moviliza a las masas y justifica acciones agresivas en defensa de la soberanía y los intereses nacionales.</Guerra02:IdeologiaDescripcion>
+        <Guerra02:IdeologiaFuente>surgió junto con el concepto moderno de nación</Guerra02:IdeologiaFuente>
+        <Guerra02:IdeologiaOrigen>El nacionalismo es una ideología y movimiento sociopolítico que surgió junto con el concepto moderno de nación, propio de la Edad Contemporánea</Guerra02:IdeologiaOrigen>
+        <Guerra02:IdeologiaPeriodo></Guerra02:IdeologiaPeriodo>
+        <Guerra02:Nombre>Nacionalismo</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nazismo -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Nazismo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ideologia"/>
+        <Guerra02:IdeologiaDescripcion>Ideología política del Partido Nacionalsocialista Alemán basada en la supremacía racial aria, el antisemitismo y el autoritarismo estatal</Guerra02:IdeologiaDescripcion>
+        <Guerra02:IdeologiaFuente>Enciclopedia del Holocausto, United States Holocaust Memorial Museum.</Guerra02:IdeologiaFuente>
+        <Guerra02:IdeologiaOrigen>“Alemania, década de 1920</Guerra02:IdeologiaOrigen>
+        <Guerra02:IdeologiaPeriodo>1933–1945</Guerra02:IdeologiaPeriodo>
+        <Guerra02:Nombre>Nazismo</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Noruega -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Noruega"/>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OIT -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OIT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:Descripcion>Organización dedicada a mejorar las condiciones laborales y promover los derechos de los trabajadores a nivel mundial</Guerra02:Descripcion>
+        <Guerra02:Nombre>Organizacion Internacional del trabajo</Guerra02:Nombre>
+        <Guerra02:Tipo>Agencia especializada de la ONU</Guerra02:Tipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:firmo rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Declaración_Universal_de_Derechos_Humanos"/>
+        <Guerra02:ActorFechaNacimiento>24 de octubre de 1945</Guerra02:ActorFechaNacimiento>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:firmo rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Atlantico_Norte"/>
+        <Guerra02:ActorFechaNacimiento>La OTAN comenzó en 1948,</Guerra02:ActorFechaNacimiento>
+        <Guerra02:Nombre>Organizacion del tratado del atlantico norte</Guerra02:Nombre>
+        <Guerra02:Tipo>Alianza Militar</Guerra02:Tipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pacto_Varsovia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pacto_Varsovia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:Descripcion>Alianza militar entre países del bloque soviético como contrapeso a la OTAN</Guerra02:Descripcion>
+        <Guerra02:Nombre>Pacto de Varsovia</Guerra02:Nombre>
+        <Guerra02:Tipo>Alianza Militar</Guerra02:Tipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Petroleo -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Petroleo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima"/>
+        <Guerra02:MateriaPrimaUnidadMedida>barriles</Guerra02:MateriaPrimaUnidadMedida>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">500000.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoDescripcion>Combustible para vehiculos y equipos militares</Guerra02:RecursoDescripcion>
+        <Guerra02:RecursoNombre>Petroleo crudo</Guerra02:RecursoNombre>
+        <Guerra02:RecursoTipo>Combustible</Guerra02:RecursoTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Primera_guerra_mundial -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Primera_guerra_mundial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Alemania"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Belgica"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Liga_de_Naciones"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OIT"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_de_Versalles"/>
+        <Guerra02:Consecuencia>Muchos maestros y estudiantes fueron reclutados abandono masivo de las aulas.
+
+La educación se centró en contenidos patrióticos y propaganda nacionalista.
+
+Se interrumpió la escolarización en zonas devastadas por el frente.</Guerra02:Consecuencia>
+        <Guerra02:GuerraDescripcion>La Primera Guerra Mundial[] (28 de julio de 1914-11 de noviembre de 1918), también conocida como la Gran Guerra, fue un conflicto mundial entre dos coaliciones: los Aliados (o Entente) y las Potencias Centrales. Los combates tuvieron lugar principalmente en Europa y Oriente Medio, así como en partes de África y Asia-Pacífico. En Europa los combates se caracterizaron por la guerra de trincheras, el uso generalizado de artillería, ametralladoras, armas químicas (gas) y la introducción de tanques y aviones. La Primera Guerra Mundial fue uno de los conflictos más mortíferos de la historia, con un saldo de unos 10 millones de muertos militares y más de 20 millones de heridos, además de unos 10 millones de muertos civiles por causas que incluían el genocidio. El movimiento de grandes cantidades de personas fue un factor importante en la mortal pandemia de gripe española.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraImpactoCultural>generando movimientos artísticos como el expresionismo y el futurismo, inspirando la creación de Dadá como reacción al horror bélico, y redefiniendo la literatura del siglo XX</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Devastación de Francia y Bélgica, deudas de guerra, inflación y desempleo masivo</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraTecnologiaUsada>Ametralladoras, artillería pesada, gases tóxicos, aviones de reconocimiento y submarinos</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Primera guerra mundial</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero2 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <Guerra02:PrisioneroCondicion>La Cruz Roja o entidades neutrales pueden inspeccionar sus condiciones de vida.</Guerra02:PrisioneroCondicion>
+        <Guerra02:PrisioneroDerecho>Derecho a mantener correspondencia con su familia y recibir socorros.</Guerra02:PrisioneroDerecho>
+        <Guerra02:PrisioneroFuente>Art. 70 y 125 del Convenio de Ginebra (III).</Guerra02:PrisioneroFuente>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero3 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <Guerra02:PrisioneroCondicion>Debe garantizarse su protección contra la violencia, intimidación o represalias.</Guerra02:PrisioneroCondicion>
+        <Guerra02:PrisioneroDerecho>Derecho a no ser sometido a torturas ni a tratos crueles o humillantes.</Guerra02:PrisioneroDerecho>
+        <Guerra02:PrisioneroFuente>Art. 17 y 87 del Convenio de Ginebra (III)</Guerra02:PrisioneroFuente>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero4 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <Guerra02:PrisioneroCondicion>No puede ser despojado de objetos de valor sin justificación legal y debe quedar constancia.</Guerra02:PrisioneroCondicion>
+        <Guerra02:PrisioneroDerecho>Derecho a conservar sus pertenencias personales esenciales y documentos de identidad.</Guerra02:PrisioneroDerecho>
+        <Guerra02:PrisioneroFuente>Art. 18 y 19 del Convenio de Ginebra (III)</Guerra02:PrisioneroFuente>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero5 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisionero5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <Guerra02:PrisioneroCondicion>Las autoridades deben garantizar un transporte seguro y la devolución de sus bienes personales.</Guerra02:PrisioneroCondicion>
+        <Guerra02:PrisioneroDerecho>Derecho a ser repatriado sin demora una vez finalizadas las hostilidades.</Guerra02:PrisioneroDerecho>
+        <Guerra02:PrisioneroFuente>Art. 118 del Convenio de Ginebra (III).</Guerra02:PrisioneroFuente>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisonero1 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisonero1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Prisioneros"/>
+        <Guerra02:PrisioneroCondicion>Debe recibir alimentación suficiente, alojamiento y atención médica adecuada.</Guerra02:PrisioneroCondicion>
+        <Guerra02:PrisioneroDerecho>Derecho a un trato humano y digno sin distinción de raza, religión o nacionalidad.</Guerra02:PrisioneroDerecho>
+        <Guerra02:PrisioneroFuente>Art. 13 y 15 del Convenio de Ginebra (III, 1949).</Guerra02:PrisioneroFuente>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Propaganda -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Propaganda">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estrategia"/>
+        <Guerra02:utilizadaEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra_fria"/>
+        <Guerra02:Consecuencia>Moral de la población (apoyo o rechazo a la guerra).
+
+Moral militar (sentido de legitimidad y motivación).
+
+Percepción internacional (justificación ante otros países).</Guerra02:Consecuencia>
+        <Guerra02:EstrategiaDescripcion>Actúa como un medio para manipular percepciones: crea una narrativa favorable, demoniza al enemigo, y mantiene el apoyo interno.</Guerra02:EstrategiaDescripcion>
+        <Guerra02:EstrategiaNombre>Propaganda</Guerra02:EstrategiaNombre>
+        <Guerra02:EstrategiaTipo>Propagandista</Guerra02:EstrategiaTipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado1 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados"/>
+        <Guerra02:refuagiadoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Reino_Unido"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado2 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados"/>
+        <Guerra02:refuagiadoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estados_Unidos"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado3 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados"/>
+        <Guerra02:refuagiadoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado4 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiado4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Refugiados"/>
+        <Guerra02:refuagiadoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Reino_Unido -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Reino_Unido">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#OTAN"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisIdioma>Ingles</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Reino Unido</Guerra02:PaisNombre>
+        <Guerra02:PaisTIpoMoneda>Euro</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Revolucion_Francesa -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Revolucion_Francesa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia"/>
+        <Guerra02:Consecuencia>Transformó la educación al promover la enseñanza laica y pública. Se eliminaron las instituciones educativas controladas por la Iglesia, y se impulsó una educación centrada en la razón y los valores republicanos. El acceso al conocimiento se democratizó gradualmente.</Guerra02:Consecuencia>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1799-11-09T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1789-05-05T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:Nombre>Revolucion Francesa</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Rifle_AK47 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Rifle_AK47">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armas_ligeras"/>
+        <Guerra02:ArmamentoAlcance rdf:datatype="http://www.w3.org/2001/XMLSchema#double">800.0</Guerra02:ArmamentoAlcance>
+        <Guerra02:ArmamentoLigeroExplotable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Guerra02:ArmamentoLigeroExplotable>
+        <Guerra02:ArmamentoProcedencia>Rusia</Guerra02:ArmamentoProcedencia>
+        <Guerra02:ArmamentoTipoMunicion>7.62x39mm</Guerra02:ArmamentoTipoMunicion>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1000.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoNombre>Rifle AK-47</Guerra02:RecursoNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Guerra"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Alemania"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Estados_Unidos"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Francia"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Japón"/>
+        <Guerra02:afectaAPais rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Reino_Unido"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Declaración_Universal_de_Derechos_Humanos"/>
+        <Guerra02:dioOrigenA rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:Consecuencia>La guerra destruyó miles de escuelas y universidades, especialmente en Europa y Asia. La educación se interrumpió durante años. Sin embargo, el período posterior impulsó grandes reformas educativas: la creación de la UNESCO (1945) promovió la reconstrucción del conocimiento y la cooperación cultural. También se expandieron los sistemas educativos públicos en muchos países como parte de la reconstrucción social y moral.</Guerra02:Consecuencia>
+        <Guerra02:GuerraDescripcion>La Segunda Guerra Mundial fue un conflicto militar global que se desarrolló entre 1939 y 1945. En ella se vieron implicadas la mayor parte de las naciones del mundo incluidas todas las grandes potencias, así como prácticamente todas las naciones europeas agrupadas en dos alianzas militares enfrentadas: los Aliados, por un lado, y las Potencias del Eje, por otro. Fue la mayor contienda bélica en la historia de la humanidad, con más de cien millones de militares movilizados y un estado de guerra total en que los grandes contendientes destinaron toda su capacidad económica, militar y científica al servicio del esfuerzo bélico, borrando la distinción entre recursos civiles y militares. Marcada por hechos de enorme repercusión que incluyeron la muerte masiva de civiles (el Holocausto, los bombardeos masivos sobre ciudades y el uso, por primera vez en un conflicto bélico, de armas nucleares), la Segunda Guerra Mundial fue la más mortífera de la historia, con un resultado de entre 50 y 70 millones de víctimas, el 2,5 % de la población mundial de esa época.</Guerra02:GuerraDescripcion>
+        <Guerra02:GuerraFechaFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1945-09-02T00:00:00</Guerra02:GuerraFechaFin>
+        <Guerra02:GuerraFechaInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1939-09-01T00:00:00</Guerra02:GuerraFechaInicio>
+        <Guerra02:GuerraImpactoCultural>Transformó la cultura global con narrativas del Holocausto y la resistencia, inspirando obras como &quot;El diario de Ana Frank&quot;, cine de Spielberg y el existencialismo de Sartre, enfatizando temas de horror, memoria y humanismo.
+Provocó un boom cultural posguerra: superhéroes en cómics, jazz y bebop en EE.UU., reconstrucción europea con el modernismo, y en Japón, el anime como escape y reflexión sobre la derrota y la bomba atómica.</Guerra02:GuerraImpactoCultural>
+        <Guerra02:GuerraImpactoEconomico>Destrucción industrial, deuda externa, desempleo masivo</Guerra02:GuerraImpactoEconomico>
+        <Guerra02:GuerraRevolucionaria rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:GuerraRevolucionaria>
+        <Guerra02:GuerraTecnologiaUsada>Radar, tanques, bombas atómicas</Guerra02:GuerraTecnologiaUsada>
+        <Guerra02:Nombre>Segunda guerra mundial</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Servia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Servia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:PaisIdioma>Serbio</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Servia</Guerra02:PaisNombre>
+        <Guerra02:PaisPIB rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.2E10</Guerra02:PaisPIB>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tanque_Leopard -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tanque_Leopard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Armamento_pesado"/>
+        <Guerra02:ArmamentoAlcance rdf:datatype="http://www.w3.org/2001/XMLSchema#double">5000.0</Guerra02:ArmamentoAlcance>
+        <Guerra02:ArmamentoPesadoCadenciaFuego rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</Guerra02:ArmamentoPesadoCadenciaFuego>
+        <Guerra02:ArmamentoPesadoCalibre>120mm</Guerra02:ArmamentoPesadoCalibre>
+        <Guerra02:ArmamentoPesadoMasa rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1500.0</Guerra02:ArmamentoPesadoMasa>
+        <Guerra02:ArmamentoPesadoPotencia>1500.0</Guerra02:ArmamentoPesadoPotencia>
+        <Guerra02:ArmamentoPesadoTripulable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Guerra02:ArmamentoPesadoTripulable>
+        <Guerra02:ArmamentoProcedencia>Alemania</Guerra02:ArmamentoProcedencia>
+        <Guerra02:RecursoNombre>Tanque Leopard 2A7</Guerra02:RecursoNombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Atlantico_Norte -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Atlantico_Norte">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Campo_Formio -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Campo_Formio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+        <Guerra02:Descripcion>Tratado entre Francia y Austria que reorganizó las fronteras europeas tras las guerras revolucionarias francesas.</Guerra02:Descripcion>
+        <Guerra02:Nombre>Tratado de Campo Formio</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Cordoba -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Cordoba">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+        <Guerra02:Descripcion>Documento que reconoció la independencia de México del Imperio Español, firmado por Agustín de Iturbide y Juan O&apos;Donojú.</Guerra02:Descripcion>
+        <Guerra02:Nombre>Tratado de Cordoba</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Paris_1783 -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_Paris_1783">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+        <Guerra02:Descripcion>Tratado que puso fin a la Guerra de Independencia de Estados Unidos, mediante el cual Gran Bretaña reconoció la independencia de las Trece Colonias.</Guerra02:Descripcion>
+        <Guerra02:Nombre>Tratado de Paris</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_de_Versalles -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_de_Versalles">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado"/>
+        <Guerra02:GuerraDescripcion>El Tratado de Versalles, firmado el 28 de junio de 1919, fue un acuerdo de paz que puso fin oficialmente a la Primera Guerra Mundial. Este tratado fue negociado durante la Conferencia de Paz de París y tuvo un impacto significativo en la historia del siglo XX, ya que impuso severas reparaciones y limitaciones a Alemania, a quien se le atribuyó la culpa de la guerra.</Guerra02:GuerraDescripcion>
+        <Guerra02:Nombre>Tratado de Versalles</Guerra02:Nombre>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_de_Westfalia -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Tratado_de_Westfalia"/>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#UNESCO -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#UNESCO">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Organizacion_Internacional"/>
+        <Guerra02:Nombre>Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura</Guerra02:Nombre>
+        <Guerra02:Tipo>Agencia especializada de la ONU</Guerra02:Tipo>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#URSS -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#URSS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:formaParte rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#ONU"/>
+        <Guerra02:participoEn rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Segunda_guerra_mundial"/>
+        <Guerra02:PaisIdioma>Ruso</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Unión de Repúblicas Socialistas Soviéticas</Guerra02:PaisNombre>
+        <Guerra02:PaisTIpoMoneda>Rublo</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ucrania -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Ucrania">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Pais"/>
+        <Guerra02:PaisIdioma>Ucraniano</Guerra02:PaisIdioma>
+        <Guerra02:PaisNombre>Ucrania</Guerra02:PaisNombre>
+        <Guerra02:PaisPIB rdf:datatype="http://www.w3.org/2001/XMLSchema#double">4.0E12</Guerra02:PaisPIB>
+        <Guerra02:PaisTIpoMoneda>Hryvnia</Guerra02:PaisTIpoMoneda>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Uranio -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Uranio">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#Materia_Prima"/>
+        <Guerra02:MateriaPrimaUnidadMedida>Kilogramos</Guerra02:MateriaPrimaUnidadMedida>
+        <Guerra02:RecursoCantidad rdf:datatype="http://www.w3.org/2001/XMLSchema#double">10000.0</Guerra02:RecursoCantidad>
+        <Guerra02:RecursoDescripcion>Combustible para reactores nucleares</Guerra02:RecursoDescripcion>
+        <Guerra02:RecursoNombre>Uranio enriquecido</Guerra02:RecursoNombre>
+        <Guerra02:RecursoTipo>Nuclear</Guerra02:RecursoTipo>
+    </NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
