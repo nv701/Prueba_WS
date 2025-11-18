@@ -261,18 +261,33 @@ def al_hacer_clic_buscar():
 
 def buscar_paises_en_guerra(nombre_guerra_buscado):
     """
-    Busca países que participaron O se vieron afectados por una guerra específica,
-    encontrando primero la guerra por su nombre (usando CONTAINS).
-    ¡VERSIÓN FINAL!: Maneja direcciones de relación Y múltiples propiedades de nombre.
+    Busca países que participaron O se vieron afectados por una guerra específica.
+    MEJORA: Ignora palabras vacías como 'la', 'el', 'de' para ser más flexible.
     """
     
-    # --- 1. Encontrar la guerra (Esta parte ya funciona) ---
-    palabras = nombre_guerra_buscado.split()
+    # --- 1. Filtrar palabras clave ---
+    palabras_sucias = nombre_guerra_buscado.split()
+    
+    # Lista de palabras que NO queremos buscar en la base de datos
+    palabras_ignoradas = ["la", "el", "las", "los", "de", "del", "en", "un", "una", "y"]
+    
     filtros_sparql = []
-    for palabra in palabras:
-        filtros_sparql.append(f'CONTAINS(LCASE(str(?nombre)), LCASE("{palabra}"))')
+    palabras_usadas = [] # Solo para mostrar en el print de depuración
+
+    for palabra in palabras_sucias:
+        # Solo añadimos el filtro si la palabra NO está en la lista de ignoradas
+        if palabra.lower() not in palabras_ignoradas:
+            filtros_sparql.append(f'CONTAINS(LCASE(str(?nombre)), LCASE("{palabra}"))')
+            palabras_usadas.append(palabra)
+    
+    # Si después de filtrar no queda nada (ej. usuario buscó solo "la"), abortamos
+    if not filtros_sparql:
+        print("La búsqueda solo contenía artículos o palabras vacías.")
+        return []
+
     filtro_completo = " && ".join(filtros_sparql)
     
+    # --- 2. Buscar la URI de la Guerra ---
     query_find_war = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         SELECT ?uri_guerra
@@ -284,46 +299,38 @@ def buscar_paises_en_guerra(nombre_guerra_buscado):
         LIMIT 1
     """
     
-    print(f"Buscando URI de la guerra que contenga TODAS las palabras: {palabras}")
+    print(f"Buscando guerra usando palabras clave: {palabras_usadas}")
     resultados_guerra = ejecutar_consulta(query_find_war)
     
     if not resultados_guerra:
-        print(f"No se pudo encontrar una guerra que contenga: {nombre_guerra_buscado}")
+        print(f"No se pudo encontrar una guerra que coincida.")
         return []
     
     uri_guerra = resultados_guerra[0]['uri_guerra']['value']
     print(f"Guerra encontrada: {uri_guerra}")
 
-    # --- 2. Buscar países (¡LA CONSULTA CORREGIDA!) ---
+    # --- 3. Buscar países (Igual que antes) ---
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         
         SELECT ?sujeto ?nombre
         WHERE {{
-            # Usamos ?sujeto como la variable para el PAÍS
-            
             # Patrón 1: ?sujeto (País) -> participoEn -> ?guerra
-            {{
-                ?sujeto ont:participoEn <{uri_guerra}> .
-            }}
+            {{ ?sujeto ont:participoEn <{uri_guerra}> . }}
             UNION
             # Patrón 2: ?guerra -> afectaAPais -> ?sujeto (País)
-            {{
-                <{uri_guerra}> ont:afectaAPais ?sujeto .
-            }}
+            {{ <{uri_guerra}> ont:afectaAPais ?sujeto . }}
             
             ?sujeto a ont:Pais . 
             
-            # --- FIX: Buscar el nombre en ont:Nombre O ont:PaisNombre ---
+            # Buscar nombre en ont:Nombre O ont:PaisNombre
             {{ ?sujeto ont:Nombre ?nombre . }}
             UNION
             {{ ?sujeto ont:PaisNombre ?nombre . }}
         }}
     """
-    print("Ejecutando consulta con UNION (doble dirección y doble nombre)...")
     resultados = ejecutar_consulta(query)
     
-    # Reformatear para la tabla (sin cambios aquí)
     resultados_formateados = []
     for res in resultados:
         resultados_formateados.append({
@@ -331,7 +338,6 @@ def buscar_paises_en_guerra(nombre_guerra_buscado):
             'nombre': res['nombre']
         })
     return resultados_formateados
-
 # --- 4. CREACIÓN DE LA INTERFAZ GRÁFICA (UI) ---
 
 # Crear la ventana principal
