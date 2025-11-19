@@ -23,10 +23,11 @@ def realizar_busqueda_inteligente(termino):
 
     # ----- INTENCIÓN 4: PREGUNTA RELACIONAL (Hard-coded) -----
     # (Esta parte es la que ya teníamos y sigue igual)
-    patron_participacion = re.search(r"paises que participaron en (.*)", termino_lower)
+    patron_participacion = re.search(r"pais.* que particip.* en (.*)", termino_lower)
+    
     if patron_participacion:
         nombre_guerra = patron_participacion.group(1).strip()
-        print(f"Detectada pregunta: 'países que participaron en...'. Buscando guerra: '{nombre_guerra}'")
+        print(f"Detectada pregunta relacional. Buscando guerra: '{nombre_guerra}'")
         return buscar_paises_en_guerra(nombre_guerra)
 
     # ----- INTENCIÓN 1: Listar todas las instancias de una clase -----
@@ -261,81 +262,67 @@ def al_hacer_clic_buscar():
 
 def buscar_paises_en_guerra(nombre_guerra_buscado):
     """
-    Busca países que participaron O se vieron afectados por una guerra específica.
-    MEJORA: Ignora palabras vacías como 'la', 'el', 'de' para ser más flexible.
+    Busca países involucrados en CUALQUIER guerra que coincida con las palabras clave.
+    CORRECCIÓN: Añade la clave 'type' para evitar el crash en la interfaz gráfica.
     """
     
     # --- 1. Filtrar palabras clave ---
     palabras_sucias = nombre_guerra_buscado.split()
-    
-    # Lista de palabras que NO queremos buscar en la base de datos
     palabras_ignoradas = ["la", "el", "las", "los", "de", "del", "en", "un", "una", "y"]
     
     filtros_sparql = []
-    palabras_usadas = [] # Solo para mostrar en el print de depuración
+    palabras_usadas = []
 
     for palabra in palabras_sucias:
-        # Solo añadimos el filtro si la palabra NO está en la lista de ignoradas
         if palabra.lower() not in palabras_ignoradas:
-            filtros_sparql.append(f'CONTAINS(LCASE(str(?nombre)), LCASE("{palabra}"))')
+            filtros_sparql.append(f'CONTAINS(LCASE(str(?nombreGuerra)), LCASE("{palabra}"))')
             palabras_usadas.append(palabra)
     
-    # Si después de filtrar no queda nada (ej. usuario buscó solo "la"), abortamos
     if not filtros_sparql:
-        print("La búsqueda solo contenía artículos o palabras vacías.")
+        print("Búsqueda vacía.")
         return []
 
     filtro_completo = " && ".join(filtros_sparql)
-    
-    # --- 2. Buscar la URI de la Guerra ---
-    query_find_war = f"""
-        PREFIX ont: <{ONTOLOGY_PREFIX}>
-        SELECT ?uri_guerra
-        WHERE {{
-            ?uri_guerra a ont:Guerra .
-            ?uri_guerra ont:Nombre ?nombre .
-            FILTER({filtro_completo})
-        }}
-        LIMIT 1
-    """
-    
-    print(f"Buscando guerra usando palabras clave: {palabras_usadas}")
-    resultados_guerra = ejecutar_consulta(query_find_war)
-    
-    if not resultados_guerra:
-        print(f"No se pudo encontrar una guerra que coincida.")
-        return []
-    
-    uri_guerra = resultados_guerra[0]['uri_guerra']['value']
-    print(f"Guerra encontrada: {uri_guerra}")
+    print(f"Buscando en TODAS las guerras que coincidan con: {palabras_usadas}")
 
-    # --- 3. Buscar países (Igual que antes) ---
+    # --- 2. CONSULTA MAESTRA ---
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         
-        SELECT ?sujeto ?nombre
+        SELECT DISTINCT ?sujeto ?nombre ?nombreGuerra
         WHERE {{
-            # Patrón 1: ?sujeto (País) -> participoEn -> ?guerra
-            {{ ?sujeto ont:participoEn <{uri_guerra}> . }}
-            UNION
-            # Patrón 2: ?guerra -> afectaAPais -> ?sujeto (País)
-            {{ <{uri_guerra}> ont:afectaAPais ?sujeto . }}
+            # A. Encontrar las guerras
+            ?uri_guerra a ont:Guerra .
+            ?uri_guerra ont:Nombre ?nombreGuerra .
+            FILTER({filtro_completo})
             
+            # B. Buscar países conectados
+            {{ ?sujeto ont:participoEn ?uri_guerra . }}
+            UNION
+            {{ ?uri_guerra ont:afectaAPais ?sujeto . }}
+            
+            # C. Datos del país
             ?sujeto a ont:Pais . 
             
-            # Buscar nombre en ont:Nombre O ont:PaisNombre
             {{ ?sujeto ont:Nombre ?nombre . }}
             UNION
             {{ ?sujeto ont:PaisNombre ?nombre . }}
         }}
+        ORDER BY ?nombreGuerra
     """
+    
     resultados = ejecutar_consulta(query)
     
     resultados_formateados = []
     for res in resultados:
+        pais_nombre = res['nombre']['value']
+        guerra_nombre = res['nombreGuerra']['value']
+        
         resultados_formateados.append({
-            'sujeto': res['sujeto'],
-            'nombre': res['nombre']
+            # --- FIX: AÑADIMOS 'type': 'literal' ---
+            # Esto engaña a la GUI para que crea que vino de SPARQLWrapper tal cual
+            'sujeto': {'value': guerra_nombre, 'type': 'literal'}, 
+            'nombre': {'value': pais_nombre, 'type': 'literal'}
         })
     return resultados_formateados
 # --- 4. CREACIÓN DE LA INTERFAZ GRÁFICA (UI) ---
