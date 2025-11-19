@@ -21,6 +21,15 @@ def realizar_busqueda_inteligente(termino):
     """
     termino_lower = termino.lower() # Convertimos a minúsculas una vez
 
+    # ----- NUEVA INTENCIÓN: IDEOLOGÍA DE UN PAÍS -----
+    # Patrón: "ideologia de [Pais]" o "ideologia del [Pais]"
+    patron_ideologia = re.search(r"ideologia de.? (.*)", termino_lower)
+    
+    if patron_ideologia:
+        nombre_pais = patron_ideologia.group(1).strip()
+        print(f"Detectada pregunta de ideología. Buscando país: '{nombre_pais}'")
+        return buscar_ideologia_de_pais(nombre_pais)
+
     # ----- INTENCIÓN 4: PREGUNTA RELACIONAL (Hard-coded) -----
     # (Esta parte es la que ya teníamos y sigue igual)
     patron_participacion = re.search(r"pais.* que particip.* en (.*)", termino_lower)
@@ -325,6 +334,68 @@ def buscar_paises_en_guerra(nombre_guerra_buscado):
             'nombre': {'value': pais_nombre, 'type': 'literal'}
         })
     return resultados_formateados
+
+def buscar_ideologia_de_pais(nombre_pais_buscado):
+    """
+    Busca la ideología asociada a un país usando la propiedad 'ont:Tiene'.
+    """
+    # 1. Filtrar palabras clave del país (ignorar artículos)
+    palabras_sucias = nombre_pais_buscado.split()
+    palabras_ignoradas = ["la", "el", "las", "los", "de", "del", "en", "un", "una"]
+    
+    filtros_sparql = []
+    palabras_usadas = []
+
+    for palabra in palabras_sucias:
+        if palabra.lower() not in palabras_ignoradas:
+            # Buscamos en el nombre del PAIS
+            filtros_sparql.append(f'CONTAINS(LCASE(str(?nombrePais)), LCASE("{palabra}"))')
+            palabras_usadas.append(palabra)
+    
+    if not filtros_sparql:
+        return []
+
+    filtro_completo = " && ".join(filtros_sparql)
+    print(f"Buscando ideología del país que coincida con: {palabras_usadas}")
+
+    # 2. CONSULTA SPARQL
+    query = f"""
+        PREFIX ont: <{ONTOLOGY_PREFIX}>
+        
+        SELECT DISTINCT ?sujeto ?nombre
+        WHERE {{
+            # A. Encontrar el País
+            ?uri_pais a ont:Pais .
+            
+            # Buscar nombre en ont:Nombre O ont:PaisNombre
+            {{ ?uri_pais ont:Nombre ?nombrePais . }}
+            UNION
+            {{ ?uri_pais ont:PaisNombre ?nombrePais . }}
+            
+            FILTER({filtro_completo})
+            
+            # B. Buscar la Ideología que el país TIENE
+            ?uri_pais ont:Tiene ?sujeto .
+            
+            # C. Obtener el nombre de la Ideología
+            ?sujeto ont:Nombre ?nombre .
+        }}
+    """
+    
+    resultados = ejecutar_consulta(query)
+    
+    resultados_formateados = []
+    for res in resultados:
+        nombre_ideologia = res['nombre']['value']
+        # En la columna URI mostramos el País para dar contexto
+        # (Aunque técnicamente el ?sujeto es la ideología)
+        
+        resultados_formateados.append({
+            'sujeto': {'value': "Ideología", 'type': 'literal'}, 
+            'nombre': {'value': nombre_ideologia, 'type': 'literal'}
+        })
+    return resultados_formateados
+
 # --- 4. CREACIÓN DE LA INTERFAZ GRÁFICA (UI) ---
 
 # Crear la ventana principal
