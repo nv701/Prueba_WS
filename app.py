@@ -5,25 +5,37 @@ import re
 app = Flask(__name__)
 
 # --- CONFIGURACIÓN ---
-ENDPOINT_URL = "http://localhost:3030/guerra/query"
+ENDPOINT_FUSEKI = "http://localhost:3030/guerra/query"
+ENDPOINT_DBPEDIA = "http://dbpedia.org/sparql"
 ONTOLOGY_PREFIX = "http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#"
 
-# --- FUNCIONES SPARQL (Misma lógica del código original) ---
+# --- FUNCIONES SPARQL ---
 
-def ejecutar_consulta(query):
-    """Función genérica para correr cualquier consulta SPARQL."""
+def ejecutar_consulta(query, source='offline'):
+    """Función genérica para correr cualquier consulta SPARQL, eligiendo la fuente."""
+    if source == 'online':
+        url = ENDPOINT_DBPEDIA
+    else: # 'offline' (Fuseki local)
+        url = ENDPOINT_FUSEKI
+        
     try:
-        sparql = SPARQLWrapper(ENDPOINT_URL)
+        sparql = SPARQLWrapper(url)
         sparql.setQuery(query)
         sparql.setReturnFormat(JSON)
+        
+        # DBpedia requiere user-agent y puede ser lenta
+        if source == 'online':
+             sparql.addCustomParameter("format", "json")
+             sparql.addCustomParameter("timeout", "30000") 
+        
         results = sparql.query().convert()
         return results["results"]["bindings"]
     except Exception as e:
-        print(f"Error de SPARQL: {e}")
+        print(f"Error de SPARQL en {source} ({url}): {e}")
         return []
 
 def buscar_instancias_de_clase(nombre_clase):
-    """Devuelve todas las instancias de una clase dada."""
+    """Devuelve todas las instancias de una clase dada (Offline)."""
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         SELECT ?sujeto ?nombre
@@ -36,10 +48,10 @@ def buscar_instancias_de_clase(nombre_clase):
             }}
         }}
     """
-    return ejecutar_consulta(query)
+    return ejecutar_consulta(query, source='offline')
 
 def buscar_uri_por_nombre(termino_nombre):
-    """Busca un individuo por su nombre exacto."""
+    """Busca un individuo por su nombre exacto (Offline)."""
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         SELECT ?sujeto
@@ -49,13 +61,10 @@ def buscar_uri_por_nombre(termino_nombre):
         }}
         LIMIT 1
     """
-    resultados = ejecutar_consulta(query)
-    if resultados:
-        return resultados[0]['sujeto']['value']
-    return None
+    return ejecutar_consulta(query, source='offline')
 
 def generar_reporte_de_individuo(uri_individuo):
-    """Devuelve todo lo que sabemos sobre un individuo."""
+    """Devuelve todo lo que sabemos sobre un individuo (Offline)."""
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         SELECT ?propiedad_uri ?valor
@@ -65,16 +74,23 @@ def generar_reporte_de_individuo(uri_individuo):
             FILTER(?propiedad_uri != <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>)
         }}
     """
-    resultados = ejecutar_consulta(query)
+    resultados = ejecutar_consulta(query, source='offline')
+    
+    # Formateo de resultados para la tabla
     resultados_formateados = []
     for res in resultados:
         prop_limpia = res['propiedad_uri']['value'].split('#')[-1]
+        
         if res['valor']['type'] == 'uri':
+            # Si el valor es una URI, mostramos solo la última parte
             val_limpio = res['valor']['value'].split('#')[-1]
         else:
             val_limpio = res['valor']['value']
+            
+        # Limitar longitud para mejor visualización
         if len(val_limpio) > 100:
             val_limpio = val_limpio[:100] + "..."
+            
         resultados_formateados.append({
             'sujeto': {'value': prop_limpia, 'type': 'literal'},
             'nombre': {'value': val_limpio, 'type': 'literal'}
@@ -82,7 +98,7 @@ def generar_reporte_de_individuo(uri_individuo):
     return resultados_formateados
 
 def buscar_por_palabra_clave(termino):
-    """Busca en la propiedad 'Nombre' usando CONTAINS."""
+    """Busca por palabra clave en la propiedad 'Nombre' (Offline)."""
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -95,65 +111,11 @@ def buscar_por_palabra_clave(termino):
         }}
         LIMIT 20
     """
-    return ejecutar_consulta(query)
-
-def buscar_paises_en_guerra(nombre_guerra_buscado):
-    """Busca países involucrados en una guerra."""
-    palabras_sucias = nombre_guerra_buscado.split()
-    palabras_ignoradas = ["la", "el", "las", "los", "de", "del", "en", "un", "una", "y"]
-    filtros_sparql = []
-    
-    for palabra in palabras_sucias:
-        if palabra.lower() not in palabras_ignoradas:
-            filtros_sparql.append(f'CONTAINS(LCASE(str(?nombreGuerra)), LCASE("{palabra}"))')
-    
-    if not filtros_sparql:
-        return []
-    
-    filtro_completo = " && ".join(filtros_sparql)
-    
-    query = f"""
-        PREFIX ont: <{ONTOLOGY_PREFIX}>
-        SELECT DISTINCT ?sujeto ?nombre ?nombreGuerra
-        WHERE {{
-            ?uri_guerra a ont:Guerra .
-            ?uri_guerra ont:Nombre ?nombreGuerra .
-            FILTER({filtro_completo})
-            {{ ?sujeto ont:participoEn ?uri_guerra . }}
-            UNION
-            {{ ?uri_guerra ont:afectaAPais ?sujeto . }}
-            ?sujeto a ont:Pais . 
-            {{ ?sujeto ont:Nombre ?nombre . }}
-            UNION
-            {{ ?sujeto ont:PaisNombre ?nombre . }}
-        }}
-        ORDER BY ?nombreGuerra
-    """
-    
-    resultados = ejecutar_consulta(query)
-    resultados_formateados = []
-    for res in resultados:
-        resultados_formateados.append({
-            'sujeto': {'value': res['nombreGuerra']['value'], 'type': 'literal'}, 
-            'nombre': {'value': res['nombre']['value'], 'type': 'literal'}
-        })
-    return resultados_formateados
+    return ejecutar_consulta(query, source='offline')
 
 def buscar_ideologia_de_pais(nombre_pais_buscado):
-    """Busca la ideología asociada a un país."""
-    palabras_sucias = nombre_pais_buscado.split()
-    palabras_ignoradas = ["la", "el", "las", "los", "de", "del", "en", "un", "una"]
-    filtros_sparql = []
-    
-    for palabra in palabras_sucias:
-        if palabra.lower() not in palabras_ignoradas:
-            filtros_sparql.append(f'CONTAINS(LCASE(str(?nombrePais)), LCASE("{palabra}"))')
-    
-    if not filtros_sparql:
-        return []
-    
-    filtro_completo = " && ".join(filtros_sparql)
-    
+    """Busca la ideología asociada a un país (Offline)."""
+    # Lógica de búsqueda simplificada para el reporte
     query = f"""
         PREFIX ont: <{ONTOLOGY_PREFIX}>
         SELECT DISTINCT ?sujeto ?nombre
@@ -162,13 +124,13 @@ def buscar_ideologia_de_pais(nombre_pais_buscado):
             {{ ?uri_pais ont:Nombre ?nombrePais . }}
             UNION
             {{ ?uri_pais ont:PaisNombre ?nombrePais . }}
-            FILTER({filtro_completo})
+            FILTER(CONTAINS(LCASE(str(?nombrePais)), LCASE("{nombre_pais_buscado}")))
             ?uri_pais ont:Tiene ?sujeto .
             ?sujeto ont:Nombre ?nombre .
         }}
     """
     
-    resultados = ejecutar_consulta(query)
+    resultados = ejecutar_consulta(query, source='offline')
     resultados_formateados = []
     for res in resultados:
         resultados_formateados.append({
@@ -177,30 +139,64 @@ def buscar_ideologia_de_pais(nombre_pais_buscado):
         })
     return resultados_formateados
 
-def realizar_busqueda_inteligente(termino):
-    """Router de búsquedas - decide qué tipo de búsqueda hacer."""
-    termino_lower = termino.lower()
+def buscar_dbpedia(termino):
+    """Busca un recurso en DBpedia por el término usando rdfs:label (Online)."""
+    print(f"Buscando en DBpedia: {termino}")
+    query = f"""
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        PREFIX dbo: <http://dbpedia.org/ontology/>
+        SELECT DISTINCT ?sujeto ?nombre ?abstract
+        WHERE {{
+            ?sujeto rdfs:label ?nombre .
+            FILTER (LANG(?nombre) = 'es') .
+            FILTER regex(str(?nombre), "{termino}", "i") .
+            OPTIONAL {{ ?sujeto dbo:abstract ?abstract . 
+                       FILTER (LANG(?abstract) = 'es') }}
+        }}
+        LIMIT 10
+    """
+    resultados = ejecutar_consulta(query, source='online')
     
+    datos_formateados = []
+    for res in resultados:
+        # Columna 1: Nombre de la entidad (rdfs:label)
+        nombre = res.get('nombre', {}).get('value', 'N/A')
+        # Columna 2: Resumen o URI
+        resumen = res.get('abstract', {}).get('value', 'URI: ' + res['sujeto']['value'])
+        
+        # Limitar longitud para la tabla
+        resumen = resumen[:100] + "..." if len(resumen) > 100 else resumen
+
+        datos_formateados.append({
+            'sujeto': {'value': nombre, 'type': 'literal'}, 
+            'nombre': {'value': resumen, 'type': 'literal'}
+        })
+    return datos_formateados
+
+def realizar_busqueda_inteligente(termino):
+    """Router de búsquedas - decide qué tipo de búsqueda hacer (Offline/Online)."""
+    termino_lower = termino.lower().strip()
+
+    # --- REGLA 1: BÚSQUEDA ONLINE (DBpedia) ---
+    patron_online = re.search(r"online (.*)", termino_lower)
+    if patron_online:
+        termino_busqueda = patron_online.group(1).strip()
+        return buscar_dbpedia(termino_busqueda), "dbpedia_online"
+    
+    # --- REGLA 2: BÚSQUEDA OFFLINE (Fuseki) ---
+
     # Ideología de un país
     patron_ideologia = re.search(r"ideologia de.? (.*)", termino_lower)
     if patron_ideologia:
         nombre_pais = patron_ideologia.group(1).strip()
         return buscar_ideologia_de_pais(nombre_pais), "ideologia"
     
-    # Países en guerra
-    patron_participacion = re.search(r"pais.* que particip.* en (.*)", termino_lower)
-    if patron_participacion:
-        nombre_guerra = patron_participacion.group(1).strip()
-        return buscar_paises_en_guerra(nombre_guerra), "paises_guerra"
-    
     # Listar clases
     mapa_clases = {
         "pais": "Pais", "paises": "Pais",
         "guerra": "Guerra", "guerras": "Guerra",
-        "arma": "Armamento", "armas": "Armamento", "armamento": "Armamento",
         "actor": "Actor", "actores": "Actor",
         "ideologia": "Ideologia", "ideologias": "Ideologia",
-        "tratado": "Tratado", "tratados": "Tratado"
     }
     
     if termino_lower in mapa_clases:
@@ -211,8 +207,8 @@ def realizar_busqueda_inteligente(termino):
     if uri_encontrada:
         return generar_reporte_de_individuo(uri_encontrada), "individuo"
     
-    # Búsqueda por palabra clave
-    return buscar_por_palabra_clave(termino), "keyword"
+    # Búsqueda por palabra clave (Offline por defecto)
+    return buscar_por_palabra_clave(termino), "keyword_offline"
 
 # --- RUTAS WEB ---
 
@@ -228,16 +224,18 @@ def buscar():
     
     resultados, tipo = realizar_busqueda_inteligente(termino)
     
-    # Formatear resultados
+    # Formatear resultados para la interfaz
     datos_formateados = []
     for res in resultados:
         col1 = res.get('sujeto', {}).get('value', 'N/A')
-        col2 = res.get('nombre', {}).get('value', '--- Sin Nombre ---')
+        col2 = res.get('nombre', {}).get('value', '--- Sin Valor ---')
         
-        if col1.startswith('http'):
-            col1 = col1.split('#')[-1]
-        if isinstance(col2, str) and col2.startswith('http'):
-            col2 = col2.split('#')[-1]
+        # Limpieza de URI si no es una búsqueda DBpedia (que ya limpia el abstract)
+        if tipo != "dbpedia_online":
+            if col1.startswith('http'):
+                col1 = col1.split('#')[-1]
+            if isinstance(col2, str) and col2.startswith('http'):
+                col2 = col2.split('#')[-1]
             
         datos_formateados.append({'col1': col1, 'col2': col2})
     
@@ -246,4 +244,5 @@ def buscar():
 if __name__ == '__main__':
     print("🚀 Servidor iniciado en http://localhost:5000")
     print("📊 Asegúrate de que Apache Fuseki esté corriendo en el puerto 3030")
+    print("\n🌐 Búsqueda Online con DBpedia se activa usando el prefijo 'online [término]'")
     app.run(debug=True, port=5000)

@@ -1,0 +1,64 @@
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbr:Battle_of_Amphipolis a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Anfípolis"@es .
+
+dbr:Battle_of_Bibracte a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Bibracte"@es .
+
+dbr:Battle_of_Brześć_Litewski a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Brest Litovsk"@es .
+
+dbr:Battle_of_Calabria a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Calabria"@es .
+
+dbr:Battle_of_Carchemish a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Karkemish"@es .
+
+dbr:Battle_of_Chiari a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Chiari"@es .
+
+dbr:Battle_of_Kock_\(1939\) a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Kock"@es .
+
+dbr:Battle_of_Marj_Ayyun a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Marjayoun"@es .
+
+dbr:Battle_of_Medellín a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Medellín"@es .
+
+dbr:Battle_of_Sentinum a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Sentino"@es .
+
+dbr:Battle_of_Tolvajärvi a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Tolvajärvi"@es .
+
+dbr:Battle_of_Towton a dbo:MilitaryConflict ;
+    rdfs:label "Batalla de Towton"@es .
+
+dbr:Battles_of_El_Bruch a dbo:MilitaryConflict ;
+    rdfs:label "Batalla del Bruch"@es .
+
+dbr:Bombardment_of_Brussels a dbo:MilitaryConflict ;
+    rdfs:label "Bombardeo de Bruselas"@es .
+
+<http://dbpedia.org/resource/Cambodian–Vietnamese_War> a dbo:MilitaryConflict ;
+    rdfs:label "Guerra camboyano-vietnamita"@es .
+
+dbr:East_Prussian_offensive a dbo:MilitaryConflict ;
+    rdfs:label "Ofensiva de Prusia Oriental"@es .
+
+dbr:Khmelnytsky_Uprising a dbo:MilitaryConflict ;
+    rdfs:label "Rebelión de Jmelnitski"@es .
+
+dbr:Operation_Solstice a dbo:MilitaryConflict ;
+    rdfs:label "Operación Solsticio"@es .
+
+<http://dbpedia.org/resource/Russo-Persian_War_(1804–1813)> a dbo:MilitaryConflict ;
+    rdfs:label "Guerra ruso-persa (1804-1813)"@es .
+
+<http://dbpedia.org/resource/Russo-Turkish_War_(1735–1739)> a dbo:MilitaryConflict ;
+    rdfs:label "Guerra ruso-turca (1735-1739)"@es .
+

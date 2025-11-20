@@ -1,0 +1,10 @@
+# Ignorar Entorno Virtual
+venv/
+
+# Ignorar Caché de Python
+__pycache__/
+*.pyc
+
+# Ignorar Archivos Generados por Fuseki/Jena
+/guerra/
+/run/
