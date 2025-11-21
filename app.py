@@ -7,32 +7,50 @@ app = Flask(__name__)
 # --- CONFIGURACIÓN ---
 ENDPOINT_FUSEKI = "http://localhost:3030/guerra/query"
 ENDPOINT_DBPEDIA = "http://dbpedia.org/sparql"
+ENDPOINT_WIKIDATA = "https://query.wikidata.org/sparql"
 ONTOLOGY_PREFIX = "http://www.semanticweb.org/rodri/ontologies/2025/8/Guerra02#"
 
 # --- FUNCIONES SPARQL ---
 
 def ejecutar_consulta(query, source='offline'):
     """Función genérica para correr cualquier consulta SPARQL, eligiendo la fuente."""
-    if source == 'online':
+    
+    # 1. Determinar URL
+    if source in ('dbpedia_online', 'online', 'online_dbpedia'):
         url = ENDPOINT_DBPEDIA
+        is_online = True
+    elif source in ('wikidata_online', 'online_wikidata'):
+        url = ENDPOINT_WIKIDATA
+        is_online = True
     else: # 'offline' (Fuseki local)
         url = ENDPOINT_FUSEKI
-        
+        is_online = False
+
     try:
         sparql = SPARQLWrapper(url)
+        sparql.setTimeout(60)
         sparql.setQuery(query)
         sparql.setReturnFormat(JSON)
+
+        # 2. Configuración para endpoints online (DBpedia y Wikidata)
+        if is_online:
+            # Requerido por DBpedia y Wikidata para identificación y formato
+            sparql.addCustomParameter("format", "json")
+            sparql.addCustomHttpHeader("User-Agent", "MiBuscadorGuerra/1.0 (contacto@example.com)")
+            
+            if url == ENDPOINT_DBPEDIA:
+                # DBpedia puede ser lenta y el timeout ayuda
+                sparql.addCustomParameter("timeout", "30000") # 30 segundos
         
-        # DBpedia requiere user-agent y puede ser lenta
-        if source == 'online':
-             sparql.addCustomParameter("format", "json")
-             sparql.addCustomParameter("timeout", "30000") 
-        
+        # 3. Ejecución y extracción de bindings
         results = sparql.query().convert()
-        return results["results"]["bindings"]
+        return results["results"]["bindings"] # <-- Asegura que siempre devolvemos la lista de resultados
+        
     except Exception as e:
-        print(f"Error de SPARQL en {source} ({url}): {e}")
-        return []
+        # 4. Manejo de errores
+        print(f"Error al ejecutar consulta en {source} ({url}): {e}")
+        return [] # Devuelve una lista vacía en caso de fallo
+
 
 def buscar_instancias_de_clase(nombre_clase):
     """Devuelve todas las instancias de una clase dada (Offline)."""
@@ -173,14 +191,60 @@ def buscar_dbpedia(termino):
         })
     return datos_formateados
 
+def buscar_wikidata(termino):
+    """Busca un recurso en Wikidata por el término y lo formatea para la tabla."""
+    print(f"Buscando en Wikidata: {termino}")
+    query = f"""
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?sujeto (?label AS ?nombre) WHERE {{ 
+      ?sujeto rdfs:label ?label .
+      FILTER(LANG(?label)='es' && regex(str(?label), "{termino}", "i"))
+    }}
+    LIMIT 10
+    """
+    
+    resultados = ejecutar_consulta(query, source='wikidata_online')
+    
+    datos_formateados = []
+    for res in resultados:
+        # Columna 1: Nombre (etiqueta)
+        nombre_label = res.get('nombre', {}).get('value', 'N/A')
+        # Columna 2: URI/Q-ID de Wikidata
+        sujeto_uri = res.get('sujeto', {}).get('value', '--- Sin URI ---')
+        
+        # Formatear la URI para que solo muestre el Q-ID
+        if sujeto_uri.startswith('http'):
+            sujeto_uri = sujeto_uri.split('/')[-1]
+
+        datos_formateados.append({
+            # Usamos 'sujeto' para el nombre principal y 'nombre' para la URI,
+            # manteniendo el formato que espera la función 'buscar'.
+            'sujeto': {'value': nombre_label, 'type': 'literal'}, 
+            'nombre': {'value': f"ID: {sujeto_uri}", 'type': 'literal'} 
+        })
+        
+    return datos_formateados
+
 def realizar_busqueda_inteligente(termino):
     """Router de búsquedas - decide qué tipo de búsqueda hacer (Offline/Online)."""
     termino_lower = termino.lower().strip()
 
-    # --- REGLA 1: BÚSQUEDA ONLINE (DBpedia) ---
-    patron_online = re.search(r"online (.*)", termino_lower)
-    if patron_online:
-        termino_busqueda = patron_online.group(1).strip()
+    # --- REGLA 1: BÚSQUEDA ONLINE ---
+    patron_dbpedia = re.search(r"^online\s+dbpedia\s+(.*)", termino_lower)
+    patron_wikidata = re.search(r"^online\s+wikidata\s+(.*)", termino_lower)
+    patron_online_defecto = re.search(r"^online\s+(.*)", termino_lower) # Para 'online [término]'
+
+    if patron_dbpedia:
+        termino_busqueda = patron_dbpedia.group(1).strip()
+        return buscar_dbpedia(termino_busqueda), "dbpedia_online"
+
+    if patron_wikidata:
+        termino_busqueda = patron_wikidata.group(1).strip()
+        return buscar_wikidata(termino_busqueda), "wikidata_online"
+
+    if patron_online_defecto:
+        # Por defecto, si dice solo 'online', va a DBpedia (o donde tú decidas)
+        termino_busqueda = patron_online_defecto.group(1).strip()
         return buscar_dbpedia(termino_busqueda), "dbpedia_online"
     
     # --- REGLA 2: BÚSQUEDA OFFLINE (Fuseki) ---
@@ -237,7 +301,7 @@ def buscar():
             if isinstance(col2, str) and col2.startswith('http'):
                 col2 = col2.split('#')[-1]
             
-        datos_formateados.append({'col1': col1, 'col2': col2})
+        datos_formateados.append({'col2': col1, 'col1': col2})
     
     return jsonify({'resultados': datos_formateados, 'tipo': tipo})
 
